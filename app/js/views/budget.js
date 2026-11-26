@@ -131,11 +131,11 @@ export function renderBudgetPage(root) {
         <h1 id="budget-title">Anggaran ${escapeHtml(monthLabel(householdProfile.month))}</h1>
         <p>Setiap rupiah diberi pekerjaan. Ubah angka amplop dan total, rasio 50/30/20, serta kartu amplop langsung bergerak.</p>
       </div>
-      <aside class="page-kpi"><div class="label">Belum diberi pekerjaan</div><div class="value num" data-unassigned-value>${escapeHtml(formatRp(summary.unassigned))}</div><div class="hint">target contoh: Rp 0</div></aside>
+      <aside class="page-kpi"><div class="label">Belum diberi pekerjaan</div><div class="value num" data-unassigned-value>${escapeHtml(formatRp(summary.unassigned))}</div><div class="hint">target zero-based: Rp 0</div></aside>
     </section>
     <section class="metric-strip" aria-label="Ringkasan anggaran">
       <article class="metric-card"><div class="label">Diberi pekerjaan</div><div class="value num" data-allocated-value>${escapeHtml(formatRp(summary.assigned))}</div><div class="sub">dari gaji ${escapeHtml(formatRp(householdProfile.incomeMonthly))}</div></article>
-      <article class="metric-card"><div class="label">Sudah terpakai</div><div class="value num">${escapeHtml(formatRp(summary.spent))}</div><div class="sub">dari transaksi seeded dan tambahan Anda</div></article>
+      <article class="metric-card"><div class="label">Sudah terpakai</div><div class="value num">${escapeHtml(formatRp(summary.spent))}</div><div class="sub">dari catatan contoh dan tambahan Anda</div></article>
       <article class="metric-card"><div class="label">Sisa amplop</div><div class="value num">${escapeHtml(formatRp(summary.left))}</div><div class="sub">belum termasuk pemasukan berikutnya</div></article>
       <article class="metric-card warn"><div class="label">Titik aman bulan</div><div class="value num">${escapeHtml(formatPercent(26 / 30, 0))}</div><div class="sub">waktu berjalan sampai 26 November</div></article>
     </section>
