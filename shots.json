@@ -1,0 +1,6 @@
+[
+  { "file": "1-cover-dashboard.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 }, "settleMs": 900 },
+  { "file": "2-budget.jpg", "path": "#/budget", "viewport": { "width": 1280, "height": 800 }, "settleMs": 900 },
+  { "file": "3-reports.jpg", "path": "#/reports", "viewport": { "width": 1280, "height": 800 }, "settleMs": 900 },
+  { "file": "4-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 }, "settleMs": 900 }
+]

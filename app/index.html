@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SAKU adalah meja uang keluarga: dasbor, anggaran, buku transaksi, tagihan, tujuan tabungan, laporan, dan panduan rumah tangga Indonesia.">
+  <title>SAKU — meja uang keluarga</title>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Lewati ke isi</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" id="brand-home" aria-label="SAKU beranda">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+          <rect x="4" y="8" width="28" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/>
+          <path d="M4 15h28M10 8v22" fill="none" stroke="currentColor" stroke-width="2.4"/>
+          <circle cx="24" cy="22" r="2.2" fill="currentColor"/>
+        </svg>
+        <span class="brand-word">SAKU</span>
+        <span class="brand-line">meja uang keluarga</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Bagian situs">
+        <a href="#/" data-nav="dashboard">Dasbor</a>
+        <a href="#/budget" data-nav="budget">Anggaran</a>
+        <a href="#/transactions" data-nav="transactions">Transaksi</a>
+        <a href="#/reports" data-nav="reports">Laporan</a>
+        <a href="#/goals" data-nav="goals">Tujuan</a>
+        <a href="#/bills" data-nav="bills">Tagihan</a>
+        <a href="#/guides" data-nav="guides">Panduan</a>
+        <a href="#/about" data-nav="about">Tentang</a>
+      </nav>
+      <form class="site-search" id="site-search" role="search" action="#/transactions">
+        <label class="visually-hidden" for="global-search-input">Cari transaksi</label>
+        <input id="global-search-input" name="q" type="search" autocomplete="off" placeholder="Cari transaksi…">
+        <button type="submit" aria-label="Cari">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+    </div>
+  </header>
+  <main class="app-shell" id="app" tabindex="-1">
+    <section class="boot-card" aria-live="polite">
+      <p class="eyebrow">SAKU</p>
+      <h1>Membuka meja uang keluarga…</h1>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <strong>SAKU</strong> · contoh buku keluarga Prasetyo, Jakarta · November 2026
+    </div>
+    <nav aria-label="Tautan kaki">
+      <a href="#/budget">Rencana bulanan</a>
+      <a href="#/guides">Panduan uang</a>
+      <a href="#/about">Metodologi</a>
+    </nav>
+  </footer>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
