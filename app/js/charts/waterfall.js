@@ -1,4 +1,4 @@
-import { axisMoney, chartColors, niceTicks, scaleLinear } from './axes.js';
+import { axisMoney, niceTicks, scaleLinear } from './axes.js';
 import { escapeHtml } from '../dom.js';
 import { formatRpCompact } from '../format.js';
 

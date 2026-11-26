@@ -1,6 +1,6 @@
-export function formatRp(value, options = {}) {
+export function formatRp(value) {
   const amount = Number.isFinite(Number(value)) ? Math.round(Number(value)) : 0;
-  const sign = amount < 0 ? '−' : options.sign ? '+' : '';
+  const sign = amount < 0 ? '−' : '';
   return `${sign}Rp ${Math.abs(amount).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')}`;
 }
 

@@ -1,7 +1,7 @@
 import { store, selectAverageDailySpend, selectCategorySpending, selectMerchantTotals, selectMonthTotals, transactionsForMonth } from '../state.js';
 import { renderCategoryDonut } from '../charts/donut.js';
 import { renderGroupedMonthBars } from '../charts/bars.js';
-import { escapeHtml, renderHtml, sumBy } from '../dom.js';
+import { escapeHtml, renderHtml } from '../dom.js';
 import { formatPercent, formatRp, formatRpCompact, monthLabel } from '../format.js';
 
 let reportMonth = '2026-11';

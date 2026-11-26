@@ -3,7 +3,7 @@ import { store, selectBudgetRows, selectGoalRows, selectMonthTotals, selectSafeT
 import { renderIncomeTrendChart } from '../charts/line.js';
 import { renderCashflowWaterfall } from '../charts/waterfall.js';
 import { renderBudgetProgressRow, renderProgressRing } from '../charts/progress.js';
-import { escapeHtml, renderHtml, cssClassForPercent } from '../dom.js';
+import { escapeHtml, renderHtml } from '../dom.js';
 import { formatDateID, formatPercent, formatRp, formatRpCompact, monthLabel, parseIsoDate } from '../format.js';
 
 export function renderMetricCard(label, value, sub, tone = '') {
@@ -20,10 +20,18 @@ export function renderMiniBill(bill) {
   </div>`;
 }
 
+const shortGoalNames = {
+  emergencyFund: 'Darurat',
+  schoolFund: 'Semester',
+  mudikFund: 'Mudik',
+  motorFund: 'Motor',
+};
+
 export function renderMiniGoal(goal) {
+  const shortName = shortGoalNames[goal.key] ?? goal.name;
   return `<div class="goal-mini">
     ${renderProgressRing(goal.percent, { size: 66, stroke: 7, aria: `${goal.name} ${formatPercent(goal.percent, 0)}` })}
-    <div class="goal-name" title="${escapeHtml(goal.name)}">${escapeHtml(goal.name)}</div>
+    <div class="goal-name" title="${escapeHtml(goal.name)}">${escapeHtml(shortName)}</div>
     <div class="goal-value num">${escapeHtml(formatRpCompact(goal.balance))}</div>
   </div>`;
 }

@@ -1,7 +1,7 @@
 import { householdProfile, budgetCategories, categoryByKey } from '../data/household.js';
 import { allTransactions, selectMonthTotals, store } from '../state.js';
 import { escapeHtml, numberFromInput, renderHtml, showToast, sumBy } from '../dom.js';
-import { formatDateID, formatRp, formatRpCompact, monthLabel } from '../format.js';
+import { formatDateID, formatRp, formatRpCompact } from '../format.js';
 
 const ledgerUi = {
   category: 'all',

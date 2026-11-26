@@ -3,7 +3,7 @@ import { budgetMethodNotes } from '../data/budget.js';
 import { store, selectBudgetSummary, selectEnvelopeRows } from '../state.js';
 import { renderEnvelopeCard } from '../charts/progress.js';
 import { clamp, escapeHtml, numberFromInput, renderHtml, showToast, cssClassForPercent } from '../dom.js';
-import { formatPercent, formatRp, formatRpCompact, monthLabel } from '../format.js';
+import { formatPercent, formatRp, monthLabel } from '../format.js';
 
 export function renderRatioGauge(ratios, allocated) {
   const values = [ratios.needs, ratios.wants, ratios.savings];

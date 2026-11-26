@@ -41,7 +41,7 @@
  .compact-metrics .metric-card{padding:8px 10px 7px}
  .compact-metrics .metric-card .value{font-size:clamp(1.08rem,1.5vw,1.38rem)}
  .compact-metrics .metric-card .sub{margin-top:2px;font-size:.71rem}
- .dashboard-grid{gap:10px;grid-template-rows:215px 215px}
+ .dashboard-grid{gap:10px;grid-template-rows:221px 221px}
  .dashboard-grid .panel{overflow:hidden}
  .dashboard-grid .panel-head{padding:10px 12px 8px}
  .dashboard-grid .panel-body{padding:9px 12px}
@@ -50,7 +50,7 @@
  .dashboard-grid .chart-key{margin-top:1px}
  .dashboard-grid .goal-mini-grid{gap:4px;padding-top:5px;padding-bottom:5px}
  .dashboard-grid .goal-mini{padding:3px 4px}
- .dashboard-grid .goal-mini svg{width:42px;height:42px}
+ .dashboard-grid .goal-mini svg{width:46px;height:46px}
  .dashboard-grid .goal-mini .goal-name{font-size:.66rem}
  .dashboard-grid .goal-mini .goal-value{font-size:.68rem}
  .dashboard-grid .bill-list{gap:4px;padding-top:6px;padding-bottom:6px}

@@ -1,4 +1,3 @@
-import { householdProfile } from '../data/household.js';
 import { goalMethodNotes } from '../data/goals.js';
 import { novemberBudget } from '../data/budget.js';
 import { selectGoalRows, store } from '../state.js';
