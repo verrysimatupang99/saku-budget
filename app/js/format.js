@@ -4,12 +4,6 @@ export function formatRp(value, options = {}) {
   return `${sign}Rp ${Math.abs(amount).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')}`;
 }
 
-export function formatSignedRp(value) {
-  const amount = Number(value) || 0;
-  if (amount < 0) return `−${formatRp(Math.abs(amount))}`;
-  return `+${formatRp(amount)}`;
-}
-
 export function formatRpCompact(value) {
   const amount = Number(value) || 0;
   const abs = Math.abs(amount);
@@ -31,13 +25,6 @@ export function formatPercent(value, digits = 0) {
 export function parseIsoDate(iso) {
   const [year, month, day] = iso.split('-').map(Number);
   return new Date(year, month - 1, day, 12, 0, 0, 0);
-}
-
-export function toIsoDate(date) {
-  const y = date.getFullYear();
-  const m = `${date.getMonth() + 1}`.padStart(2, '0');
-  const d = `${date.getDate()}`.padStart(2, '0');
-  return `${y}-${m}-${d}`;
 }
 
 export function monthKeyOf(iso) {
@@ -69,10 +56,6 @@ export function daysBetween(startIso, endIso) {
 export function addMonthsToMonthKey(monthKey, count) {
   const [year, month] = monthKey.split('-').map(Number);
   const date = new Date(year, month - 1 + count, 1, 12);
-  return `${date.getFullYear()}-${`${date.getMonth() + 1}`.padStart(2, '0')}`;
-}
-
-export function monthKeyFromDate(date) {
   return `${date.getFullYear()}-${`${date.getMonth() + 1}`.padStart(2, '0')}`;
 }
 

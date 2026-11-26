@@ -3,7 +3,7 @@ import { novemberBudget, octoberBudget } from './data/budget.js';
 import { seedTransactions } from './data/transactions.js';
 import { savingsGoals } from './data/goals.js';
 import { recurringBills, debts } from './data/bills.js';
-import { addMonthsToMonthKey, daysBetween, daysInMonth, monthKeyOf, parseIsoDate, toIsoDate } from './format.js';
+import { addMonthsToMonthKey, daysBetween, daysInMonth, monthKeyOf, parseIsoDate } from './format.js';
 import { sumBy } from './dom.js';
 
 const STORAGE_KEY = 'saku-family-money-desk-v1';
@@ -348,13 +348,4 @@ export function selectAverageDailySpend(state, month = householdProfile.month) {
   const totals = selectMonthTotals(state, month);
   const divisor = month === householdProfile.month ? parseIsoDate(householdProfile.asOf).getDate() : daysInMonth(month);
   return { amount: totals.spending / divisor, days: divisor, spending: totals.spending };
-}
-
-export function selectNextUnsettledBill(state) {
-  return selectUpcomingBills(state).find((bill) => !bill.paid) ?? selectUpcomingBills(state)[0];
-}
-
-export function selectEndOfMonthDate() {
-  const [year, month] = householdProfile.month.split('-').map(Number);
-  return toIsoDate(new Date(year, month, 0, 12));
 }

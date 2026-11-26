@@ -19,16 +19,6 @@ export function sumBy(items, pick) {
   return items.reduce((total, item) => total + (Number(pick(item)) || 0), 0);
 }
 
-export function groupBy(items, pick) {
-  const groups = new Map();
-  for (const item of items) {
-    const key = pick(item);
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(item);
-  }
-  return groups;
-}
-
 export function showToast(message) {
   document.querySelectorAll('.toast').forEach((node) => node.remove());
   const toast = document.createElement('div');

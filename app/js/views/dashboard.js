@@ -76,7 +76,7 @@ export function renderDashboardPage(root) {
         <div class="panel-body progress-list">
           ${importantRows.map((row) => renderBudgetProgressRow(row, { pace: monthProgress })).join('')}
         </div>
-        <header class="panel-head panel-inner-head"><div><h2>Transaksi terbaru</h2><p>lima catatan terakhir di buku</p></div><a class="button quiet small" href="#/transactions">Buku</a></header>
+        <header class="panel-head panel-inner-head"><div><h2>Transaksi terbaru</h2><p>tiga catatan terakhir di buku</p></div><a class="button quiet small" href="#/transactions">Buku</a></header>
         <div class="panel-body txn-list compact-list">${recent.map(renderRecentTransaction).join('')}</div>
       </section>
 

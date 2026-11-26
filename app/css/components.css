@@ -27,7 +27,6 @@
  .side-stack{display:grid;gap:12px;align-content:start}
  .compact-list .txn-row,.compact-list .bill-item,.compact-list .rank-row{padding-top:6px;padding-bottom:6px}
  .compact-chart.panel-body,.panel-body.compact-chart{padding-top:7px;padding-bottom:7px}
- .goal-mini-grid.two-col{grid-template-columns:repeat(2,minmax(0,1fr))}
  .goal-mini-grid.four-row .goal-mini{padding:4px 2px;text-align:center}
  .goal-mini-grid.four-row .goal-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.6rem}
  .goal-mini-grid.four-row .goal-value{font-size:.62rem}
@@ -74,7 +73,6 @@
  .span-6{grid-column:span 6}
  .span-7{grid-column:span 7}
  .span-8{grid-column:span 8}
- .span-9{grid-column:span 9}
  .span-12{grid-column:1/-1}
  .row-span-2{grid-row:span 2}
  .progress-list{display:grid;gap:9px}
@@ -86,7 +84,6 @@
  .progress-fill.over{background:var(--danger)}
  .progress-fill.hot{background:var(--warning)}
  .progress-track .pace-marker{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink);opacity:.55}
- .progress-caption{color:var(--ink-mute);font-size:.72rem}
  .bill-list{display:grid}
  .bill-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--hairline)}
  .bill-item:last-child{border-bottom:0}
@@ -123,7 +120,6 @@
  .chart-key span{display:inline-flex;align-items:center;gap:6px}
  .key-swatch{display:inline-block;width:12px;height:3px;border-radius:2px;background:currentColor}
  .key-swatch.box{height:9px;border-radius:2px}
- .chart-empty{padding:24px;color:var(--ink-mute);text-align:center}
  .waterfall-label{font-size:9px;fill:var(--ink-soft)}
  .waterfall-value{font-size:9.5px;fill:var(--ink);font-weight:700}
  .waterfall-bar.pos{fill:var(--accent)}
@@ -149,12 +145,8 @@
  .sort-button[aria-sort="descending"]::after{content:"↓";color:var(--accent)}
  .form-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:9px}
  .field{display:grid;gap:4px;min-width:0}
- .field.span2{grid-column:span 2}
  .field.span3{grid-column:span 3}
- .field.span4{grid-column:span 4}
- .field.span5{grid-column:span 5}
  .field.span6{grid-column:span 6}
- .field.span12{grid-column:1/-1}
  .field label{color:var(--ink-soft);font-size:.7rem;font-weight:760;letter-spacing:.04em;text-transform:uppercase}
  .field input,.field select,.field textarea{width:100%;min-height:36px;padding:7px 9px;border:1px solid var(--hairline-dark);border-radius:6px;background:#fffdf7;font-size:.83rem}
  .field textarea{min-height:72px;resize:vertical}
@@ -243,7 +235,7 @@
  @media (max-width: 980px){.metric-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
 .grid-12{grid-template-columns:repeat(6,minmax(0,1fr))}
 .span-3,.span-4{grid-column:span 3}
-.span-5,.span-6,.span-7,.span-8,.span-9{grid-column:1/-1}
+.span-5,.span-6,.span-7,.span-8{grid-column:1/-1}
 .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .donut-layout{grid-template-columns:1fr}
 .goal-mini-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -254,16 +246,15 @@
 .page-kpi{margin-top:10px;min-width:0}
 .metric-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .metric-card{padding:9px}
-.metric-card.value{font-size:1.08rem}
-.metric-card.sub{white-space:normal}
+.metric-card .value{font-size:1.08rem}
+.metric-card .sub{white-space:normal}
 .grid-12{display:block}
 .grid-12>*+*{margin-top:10px}
 .progress-row{grid-template-columns:minmax(82px,1fr) minmax(84px,1fr);gap:6px}
-.progress-row.figures{grid-column:1/-1;text-align:left}
+.progress-row .figures{grid-column:1/-1;text-align:left}
 .ledger-toolbar{grid-template-columns:1fr}
 .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.field.span2,.field.span3,.field.span4,.field.span5,.field.span6{grid-column:span 1}
-.field.span12{grid-column:1/-1}
+.field.span3,.field.span6{grid-column:span 1}
 .envelope-grid,.guide-grid,.glossary{grid-template-columns:1fr}
 .gauge-wrap{grid-template-columns:1fr}
 .gauge-wrap svg{margin:0 auto}
